@@ -1,0 +1,19 @@
+{
+  "principles": [
+    {
+      "id": "systems-first",
+      "title": "Design systems before features",
+      "description": "I focus on building mechanisms that scale decisions, not just interfaces."
+    },
+    {
+      "id": "automate-judgment",
+      "title": "Automate judgment, not just workflows",
+      "description": "AI should replace bottlenecks in thinking, not just labor."
+    },
+    {
+      "id": "own-outcomes",
+      "title": "Own outcomes, not lanes",
+      "description": "I take responsibility across product, ops, and delivery when needed."
+    }
+  ]
+}

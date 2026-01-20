@@ -1,0 +1,16 @@
+{
+  "decisionId": "telehealth-system",
+  "title": "Telehealth Consultation System",
+  "role": "Senior Product Manager",
+  "company": "Mosaic Wellness",
+  "period": "2023-2024",
+  "status": "coming-soon",
+
+  "tldr": {
+    "decision": "Design an end-to-end telehealth system with zero dedicated engineering support initially",
+    "outcome": "66% increase in appointment completion, 25% longer session durations",
+    "readTime": "Coming soon"
+  },
+
+  "whyItMattered": "Low completion rates were driving churn and eroding customer trust in telehealth."
+}

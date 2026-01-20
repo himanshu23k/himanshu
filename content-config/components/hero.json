@@ -1,0 +1,42 @@
+{
+  "componentId": "hero-home",
+  "data": {
+    "name": "Himanshu K. Khurana",
+    "headline": {
+      "prefix": "Hello! I'm,",
+      "emphasis": "Himanshu K. Khurana",
+      "suffix": ""
+    },
+    "roles": [
+      "I build AI-powered product systems that scale quality, operations, and growth."
+    ],
+    "profileImage": {
+      "src": "/profile/himanshu.webp",
+      "alt": "Himanshu K. Khurana"
+    },
+    "companyLogos": [
+      { "name": "Currently operating as a Senior Product Manager at Mosaic Wellness", "alt": "Mosaic Wellness" }
+    ],
+    "valueProposition": {
+      "prefix": "I work on problems where",
+      "emphasis1": "systems, judgment, ",
+      "connector": "and",
+      "emphasis2": "ownership",
+      "suffix": "matter the most."
+    },
+    "principles": [
+      {
+        "title": "Systems over surfaces",
+        "description": "I build mechanisms that scale decisions, not just interfaces."
+      },
+      {
+        "title": "Judgment vs automation",
+        "description": "I use AI where judgment breaks, not where effort exists."
+      },
+      {
+        "title": "Accountability over roles",
+        "description": "I take responsibility for outcomes, not just scope."
+      }
+    ]
+  }
+}

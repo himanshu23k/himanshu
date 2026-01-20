@@ -1,0 +1,27 @@
+{
+  "components": {
+    "hero": {
+      "className": "relative"
+    },
+    "workPreview": {
+      "layout": "cards"
+    },
+    "decisionCard": {
+      "showImage": true
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "path": "/",
+        "type": "internal"
+      }
+    ]
+  },
+  "footer": {
+    "email": "hello.hemanshoo@gmail.com",
+    "linkedin": "https://linkedin.com/in/hemanshoo",
+    "copyright": "Himanshu K. Khurana"
+  }
+}

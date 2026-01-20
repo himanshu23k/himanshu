@@ -1,0 +1,53 @@
+{
+  "decisionId": "ai-quality-audit",
+  "title": "AI-Powered Quality Audit System",
+  "role": "Senior Product Manager",
+  "company": "Mosaic Wellness",
+  "period": "2024",
+
+  "tldr": {
+    "decision": "Automate quality audits with AI instead of scaling manual reviewers",
+    "outcome": "99.5% coverage with 90%+ accuracy, saving ~25L INR/month",
+    "readTime": "30 seconds"
+  },
+
+  "narrative": {
+    "context": "Telehealth consultations were growing faster than QA capacity. Manual audits covered only 7% of consultations, creating inconsistent quality and eroding trust. The existing process relied on doctor reviewers who could only sample a fraction of sessions.",
+
+    "tension": {
+      "whatCouldHaveFailed": "AI models could have produced unacceptable false positive rates, flagging good consultations as problematic and damaging doctor morale.",
+      "leadershipResistance": "Initial skepticism about AI reliability vs. human judgment for medical quality assessment. Questions about whether machines could evaluate nuanced clinical conversations.",
+      "tradeOffAccepted": "Temporary higher false positive rate during model training in exchange for eventual 14x coverage increase. Short-term noise for long-term signal."
+    },
+
+    "decision": "Automate quality audits instead of scaling manual reviewers",
+
+    "alternativesRejected": [
+      {
+        "option": "Hire more doctor reviewers",
+        "whyRejected": "Linear cost scaling with volume. Even with 3x headcount, coverage would cap at ~15-20%. Not sustainable."
+      },
+      {
+        "option": "Random sample audits",
+        "whyRejected": "Would miss systematic quality issues. No learning loop. Reactive instead of proactive."
+      },
+      {
+        "option": "Post-hoc patient feedback only",
+        "whyRejected": "Reactive, not preventive. By the time feedback arrives, damage is done. Low response rates skew data."
+      }
+    ],
+
+    "riskAccepted": "Temporary false positives in early AI models while the system learned patterns. Accepted short-term friction with doctors for long-term quality gains.",
+
+    "outcome": {
+      "coverage": "7% → 99.5%",
+      "accuracy": "90%+ maintained",
+      "costImpact": "~25L INR/month reduction in fixed reviewer costs",
+      "systemEffect": "Enabled gig-based QA model with cost elasticity. Quality scales with volume automatically."
+    },
+
+    "longTermEffect": "Created a scalable quality system that learns and improves, rather than a headcount problem that grows with volume. Quality became a product feature, not an operational burden."
+  },
+
+  "whyItMattered": "Quality audits were the bottleneck blocking telehealth scale and trust. Without consistent quality, growth would erode customer confidence."
+}

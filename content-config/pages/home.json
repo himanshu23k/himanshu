@@ -1,0 +1,32 @@
+{
+  "pageId": "home",
+  "title": "Himanshu K. Khurana — Senior Product Manager",
+  "description": "Senior Product Manager building AI-powered systems that scale operations, quality, and growth.",
+  "metadata": {
+    "canonicalUrl": "https://himanshukhurana.com",
+    "ogImage": "/og/home-og.webp",
+    "keywords": [
+      "Product Manager",
+      "AI Product Manager",
+      "Senior Product Manager",
+      "Growth",
+      "Generative AI",
+      "Product Strategy",
+      "Systems Design"
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "order": 1,
+      "ref": "hero-home"
+    },
+    {
+      "id": "work-preview",
+      "component": "workPreview",
+      "order": 2,
+      "ref": "workPreview-selected"
+    }
+  ]
+}

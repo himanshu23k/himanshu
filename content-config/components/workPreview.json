@@ -1,0 +1,70 @@
+{
+  "componentId": "workPreview-selected",
+  "data": {
+    "title": {
+      "prefix": "Selected ",
+      "emphasis1": "Work",
+      "connector": "&",
+      "emphasis2": "Decision",
+      "suffix": "stories"
+    },
+    "highlights": [
+      {
+        "id": "ai-quality-audit",
+        "role": "Senior Product Manager",
+        "company": "Mosaic Wellness",
+        "title": "AI-Powered Quality Audit System",
+        "decisionHook": "When manual audits capped quality visibility at 7%, I chose to automate judgment instead of hiring more reviewers.",
+        "whyItMattered": "Quality audits were blocking scale and trust across the telehealth platform.",
+        "image": {
+          "src": "/work/ai-quality-audit-hero.webp",
+          "alt": "AI Quality Audit System"
+        },
+        "decisionLink": "/decisions/ai-quality-audit",
+        "status": "available"
+      },
+      {
+        "id": "telehealth-system",
+        "role": "Senior Product Manager",
+        "company": "Mosaic Wellness",
+        "title": "Telehealth Consultation System",
+        "decisionHook": "When appointment completion lagged and sessions ran short, I designed an end-to-end system with zero dedicated engineering support initially.",
+        "whyItMattered": "Low completion rates were driving churn and eroding customer trust in telehealth.",
+        "image": {
+          "src": "/work/telehealth-hero.webp",
+          "alt": "Telehealth Consultation System"
+        },
+        "decisionLink": "/decisions/telehealth-system",
+        "status": "coming-soon"
+      },
+      {
+        "id": "telehealth-system",
+        "role": "Senior Product Manager",
+        "company": "Mosaic Wellness",
+        "title": "Telehealth Consultation System",
+        "decisionHook": "When appointment completion lagged and sessions ran short, I designed an end-to-end system with zero dedicated engineering support initially.",
+        "whyItMattered": "Low completion rates were driving churn and eroding customer trust in telehealth.",
+        "image": {
+          "src": "/work/telehealth-hero.webp",
+          "alt": "Telehealth Consultation System"
+        },
+        "decisionLink": "/decisions/telehealth-system",
+        "status": "coming-soon"
+      },
+      {
+        "id": "telehealth-system",
+        "role": "Senior Product Manager",
+        "company": "Mosaic Wellness",
+        "title": "Telehealth Consultation System",
+        "decisionHook": "When appointment completion lagged and sessions ran short, I designed an end-to-end system with zero dedicated engineering support initially.",
+        "whyItMattered": "Low completion rates were driving churn and eroding customer trust in telehealth.",
+        "image": {
+          "src": "/work/telehealth-hero.webp",
+          "alt": "Telehealth Consultation System"
+        },
+        "decisionLink": "/decisions/telehealth-system",
+        "status": "coming-soon"
+      }
+    ]
+  }
+}
