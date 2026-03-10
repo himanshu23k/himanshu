@@ -3,12 +3,12 @@
   "data": {
     "name": "Himanshu K. Khurana",
     "headline": {
-      "prefix": "Hello! I'm,",
-      "emphasis": "Himanshu K. Khurana",
+      "prefix": "Hello! I'm Himanshu,",
+      "emphasis": ["a Product Designer", "a Product Manager", "a Product Builder", "an Orchestrator", "an Architect"],
       "suffix": ""
     },
     "roles": [
-      "I build AI-powered product systems that scale quality, operations, and growth."
+      "I build product systems that scale quality, operations, and growth while leveraging AI."
     ],
     "profileImage": {
       "src": "/profile/himanshu.webp",

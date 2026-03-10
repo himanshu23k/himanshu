@@ -1,6 +1,5 @@
 import { ReactNode } from "react";
 import { useLocation } from "react-router-dom";
-import Nav from "./Nav";
 import Footer from "./Footer";
 
 interface LayoutProps {
@@ -13,7 +12,6 @@ export default function Layout({ children }: LayoutProps) {
 
   return (
     <div className={`min-h-screen flex flex-col ${isHome ? "bg-dark-900" : "bg-gray-50"}`}>
-      <Nav />
       <main className="flex-1">
         {children}
       </main>

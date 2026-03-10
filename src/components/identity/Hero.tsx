@@ -1,6 +1,8 @@
 import { useEffect, useRef } from "react";
 import { loadHeroConfig } from "@/lib/contentLoader";
 import LogoMarquee from "@/components/shared/LogoMarquee";
+import AnimatedTextCycle from "@/components/ui/animated-text-cycle";
+import { MagneticButton } from "@/components/ui/magnetic-button";
 
 export default function Hero() {
   const { data } = loadHeroConfig();
@@ -104,22 +106,18 @@ export default function Hero() {
               ref={contentRef}
               className="flex flex-col items-center text-center px-6 max-w-4xl mx-auto"
             >
-              {/* Profile Image */}
-              <div className="mb-10">
-                <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white/10 bg-dark-700/80 backdrop-blur-sm">
-                  <img 
-                    src="https://res.cloudinary.com/anubhavshaala/image/upload/v1768858823/hk_yysftt.gif"
-                    alt={data.name}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </div>
-
               {/* Headline */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-8">
-                <span className="text-gray-400 italic">{data.headline.prefix}</span>{" "}
-                <span className="text-white font-semibold">{data.headline.emphasis}</span>{" "}
-                <span className="text-gray-400">{data.headline.suffix}</span>
+                <span className="text-gray-400 italic">{data.headline.prefix}</span>
+                <br />
+                <AnimatedTextCycle
+                  words={data.headline.emphasis}
+                  interval={3000}
+                  className="text-white font-semibold"
+                />
+                {data.headline.suffix && (
+                  <span className="text-gray-400"> {data.headline.suffix}</span>
+                )}
               </h1>
 
               {/* Roles */}
@@ -134,23 +132,25 @@ export default function Hero() {
                 ))}
               </div>
 
-              {/* Scroll indicator */}
-              <button
-                onClick={scrollToContent}
-                className="group"
-                aria-label="Scroll to content"
-              >
-                <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm flex items-center justify-center transition-all group-hover:bg-white/10 group-hover:border-white/20">
-                  <svg 
-                    className="w-5 h-5 text-gray-400 animate-bounce-slow" 
-                    fill="none" 
-                    viewBox="0 0 24 24" 
-                    stroke="currentColor"
-                  >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </div>
-              </button>
+              {/* Scroll indicator - Magnetic CTA */}
+              <MagneticButton distance={0.5}>
+                <button
+                  onClick={scrollToContent}
+                  className="group"
+                  aria-label="Scroll to content"
+                >
+                  <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm flex items-center justify-center transition-all group-hover:bg-white/10 group-hover:border-white/20">
+                    <svg
+                      className="w-5 h-5 text-gray-400 animate-bounce-slow"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </div>
+                </button>
+              </MagneticButton>
             </div>
           </div>
         </div>

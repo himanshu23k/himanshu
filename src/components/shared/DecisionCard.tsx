@@ -12,9 +12,9 @@ export default function DecisionCard({ highlight, isDark = false }: DecisionCard
   const isComingSoon = highlight.status === "coming-soon";
 
   const CardContent = () => (
-    <>
-      {/* Image placeholder */}
-      <div className={`aspect-[16/9] rounded-lg overflow-hidden mb-6 ${
+    <div className="flex flex-col lg:flex-row lg:gap-8 lg:h-[50vh]">
+      {/* Image placeholder - 60% width on desktop */}
+      <div className={`aspect-[16/9] lg:aspect-auto lg:h-full rounded-lg overflow-hidden mb-6 lg:mb-0 lg:w-[60%] lg:flex-shrink-0 ${
         isDark ? "bg-dark-600" : "bg-gray-100"
       }`}>
         <div className={`w-full h-full flex items-center justify-center ${
@@ -28,61 +28,64 @@ export default function DecisionCard({ highlight, isDark = false }: DecisionCard
         </div>
       </div>
 
-      {/* Role & Company */}
-      <div className="flex items-center gap-2 mb-3">
-        <span className={`text-sm ${isDark ? "text-gray-400" : "text-gray-500"}`}>
-          {highlight.role}
-        </span>
-        <span className={isDark ? "text-gray-600" : "text-gray-300"}>·</span>
-        <span className={`text-sm ${isDark ? "text-gray-400" : "text-gray-500"}`}>
-          {highlight.company}
-        </span>
-        {isComingSoon && (
-          <span className={`ml-2 px-2 py-0.5 text-xs font-medium rounded ${
-            isDark 
-              ? "text-gray-400 bg-white/5" 
-              : "text-gray-500 bg-gray-100"
-          }`}>
-            Coming soon
+      {/* Content - 40% width on desktop */}
+      <div className="lg:w-[40%] lg:max-w-[40%] lg:flex-shrink-0 lg:flex lg:flex-col lg:h-full lg:overflow-y-auto lg:overflow-x-hidden lg:min-h-0 lg:py-4">
+        {/* Role & Company */}
+        <div className="flex items-center gap-2 mb-3">
+          <span className={`text-sm ${isDark ? "text-gray-400" : "text-gray-500"}`}>
+            {highlight.role}
           </span>
-        )}
-      </div>
-
-      {/* Title */}
-      <h3 className={`font-semibold text-xl lg:text-2xl mb-4 ${
-        isDark ? "text-white" : "text-gray-900"
-      }`}>
-        {highlight.title}
-      </h3>
-
-      {/* Decision Hook */}
-      <p className={`text-base lg:text-lg leading-relaxed mb-4 ${
-        isDark ? "text-gray-300" : "text-gray-700"
-      }`}>
-        {highlight.decisionHook}
-      </p>
-
-      {/* Why It Mattered */}
-      <p className={`text-sm italic ${isDark ? "text-gray-500" : "text-gray-500"}`}>
-        {highlight.whyItMattered}
-      </p>
-
-      {/* Link */}
-      <div className="mt-6">
-        <span className={`inline-flex items-center gap-2 text-sm font-medium transition-colors ${
-          isComingSoon 
-            ? isDark ? "text-gray-500" : "text-gray-400"
-            : isDark ? "text-accent-400 hover:text-accent-500" : "text-accent-600 hover:text-accent-700"
-        }`}>
-          {isComingSoon ? "Story coming soon" : "View decision story"}
-          {!isComingSoon && (
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
+          <span className={isDark ? "text-gray-600" : "text-gray-300"}>·</span>
+          <span className={`text-sm ${isDark ? "text-gray-400" : "text-gray-500"}`}>
+            {highlight.company}
+          </span>
+          {isComingSoon && (
+            <span className={`ml-2 px-2 py-0.5 text-xs font-medium rounded ${
+              isDark 
+                ? "text-gray-400 bg-white/5" 
+                : "text-gray-500 bg-gray-100"
+            }`}>
+              Coming soon
+            </span>
           )}
-        </span>
+        </div>
+
+        {/* Title */}
+        <h3 className={`font-semibold text-xl lg:text-2xl mb-4 break-words w-full max-w-full ${
+          isDark ? "text-white" : "text-gray-900"
+        }`}>
+          {highlight.title}
+        </h3>
+
+        {/* Decision Hook */}
+        <p className={`text-base lg:text-lg leading-relaxed mb-4 break-words w-full max-w-full overflow-wrap-anywhere ${
+          isDark ? "text-gray-300" : "text-gray-700"
+        }`}>
+          {highlight.decisionHook}
+        </p>
+
+        {/* Why It Mattered */}
+        <p className={`text-sm italic break-words w-full max-w-full ${isDark ? "text-gray-500" : "text-gray-500"}`}>
+          {highlight.whyItMattered}
+        </p>
+
+        {/* Link */}
+        <div className="mt-6">
+          <span className={`inline-flex items-center gap-2 text-sm font-medium transition-colors ${
+            isComingSoon 
+              ? isDark ? "text-gray-500" : "text-gray-400"
+              : isDark ? "text-accent-400 hover:text-accent-500" : "text-accent-600 hover:text-accent-700"
+          }`}>
+            {isComingSoon ? "Story coming soon" : "View decision story"}
+            {!isComingSoon && (
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            )}
+          </span>
+        </div>
       </div>
-    </>
+    </div>
   );
 
   // Coming soon modal

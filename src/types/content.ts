@@ -56,7 +56,7 @@ export interface CompanyLogo {
 
 export interface HeroHeadline {
   prefix: string;
-  emphasis: string;
+  emphasis: string[];
   suffix: string;
 }
 
@@ -117,6 +117,119 @@ export interface WorkPreviewData {
 export interface WorkPreviewConfig {
   componentId: string;
   data: WorkPreviewData;
+}
+
+// ============================================================================
+// Thinking Component
+// ============================================================================
+
+export interface ThinkingData {
+  title: SectionTitle;
+  howIDecide: {
+    title: string;
+    heuristics: string[];
+  };
+  whatIDontOptimizeFor: {
+    title: string;
+    items: string[];
+  };
+}
+
+export interface ThinkingConfig {
+  componentId: string;
+  data: ThinkingData;
+}
+
+// ============================================================================
+// Background Component
+// ============================================================================
+
+export interface TimelineMetric {
+  value: string;
+  label: string;
+}
+
+export interface TimelineWorkEntry {
+  role: string;
+  company: string;
+  duration: string;
+  businessImpact?: string;
+  highlights: string[];
+  metrics?: TimelineMetric[];
+}
+
+export interface TimelineRecognitionEntry {
+  title: string;
+  year: string;
+  description?: string;
+}
+
+export interface TimelineEducationEntry {
+  degree: string;
+  institution: string;
+  period: string;
+}
+
+export interface TimelineExplorationEntry {
+  title: string;
+  description: string;
+}
+
+/** URL only, or { src: full-size URL, preview?: thumbnail URL }. */
+export type TimelineImageEntry = string | { src: string; preview?: string };
+
+export interface TimelinePeriod {
+  period: string;
+  narrative?: string;
+  images?: TimelineImageEntry[];
+  work?: TimelineWorkEntry[];
+  recognition?: TimelineRecognitionEntry[];
+  education?: TimelineEducationEntry[];
+  explorations?: TimelineExplorationEntry[];
+}
+
+export interface BackgroundProfileIntro {
+  name: string;
+  title: string;
+  description: string;
+  imageUrl: string;
+  /** Optional direct phone number, e.g. +918699986425 */
+  phone?: string;
+  /** Optional email for mailto links */
+  email?: string;
+  /** Optional WhatsApp number, e.g. 8699986425 (no country code) */
+  whatsappNumber?: string;
+  linkedinUrl?: string;
+}
+
+export interface BackgroundSections {
+  profileLabel?: string;
+  profileSubtitle?: string;
+  profileTimelineConnector?: string;
+  connectorSubtitle?: string;
+  timelineLabel?: string;
+  linksLabel?: string;
+}
+
+export interface BackgroundData {
+  title: SectionTitle;
+  intro?: string;
+  sections?: BackgroundSections;
+  labels?: {
+    impact?: string;
+    education?: string;
+  };
+  profileIntro?: BackgroundProfileIntro;
+  timeline: TimelinePeriod[];
+  links: {
+    linkedin: string;
+    email: string;
+  };
+}
+
+export interface BackgroundConfig {
+  componentId: string;
+  data: BackgroundData;
 }
 
 // ============================================================================

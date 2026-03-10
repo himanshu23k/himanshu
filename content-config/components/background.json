@@ -1,0 +1,213 @@
+{
+  "componentId": "background",
+  "data": {
+    "title": {
+      "prefix": "From architecture to AI — ",
+      "emphasis1": "systems thinking",
+      "connector": "&",
+      "emphasis2": "product leadership",
+      "suffix": " across 8 years"
+    },
+    "sections": {
+      "profileTimelineConnector": "How I got here",
+      "connectorSubtitle": "Tracing back the steps to exploring spatial design & built environment to owning from delivering digital products used by millions..."
+    },
+    "labels": {
+      "impact": "Impact",
+      "education": "Education"
+    },
+    "profileIntro": {
+      "name": "Himanshu K. Khurana",
+      "title": "Product Lead",
+      "description": "A design-native product thinker shaping experiences where technology, systems, and human behavior intersect.",
+      "imageUrl": "https://res.cloudinary.com/anubhavshaala/image/upload/v1768858823/hk_yysftt.gif",
+      "phone": "+918699986425",
+      "email": "hello.hemanshoo@gmail.com",
+      "whatsappNumber": "8699986425",
+      "linkedinUrl": "https://linkedin.com/in/himanshukk"
+    },
+    "timeline": [
+      {
+        "period": "2025 – Now",
+        "narrative": "Driving platform initatives to supplement business goals across 3 brands with 10M+ MAU",
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80",
+            "preview": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80"
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&q=80",
+            "preview": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&q=80"
+          },
+          "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+          "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80"
+        ],
+        "work": [
+          {
+            "role": "Senior Product Manager",
+            "company": "Mosaic Wellness",
+            "duration": "Oct 2024 – Present",
+            "businessImpact": "~$4M+ cummulative revenue in FY 25-26",
+            "highlights": [
+              "Reduced cancellation rate by ~25%, directly contributing to booked revenue",
+              "AI Consultation Audit System: scaled to ~99.5% audit coverage from 7% with Manual audits, enabling the transition of full-time employed doctors to gig-doctor model. Contrbuting to reduction of fixed doctor costs without incurring overhead of manual quality audits",
+              "Improved TaT from 27% consultations assigned in 5 mins to 78%, leading to improved retention, customer queries & cancellation reduction",
+              "Built an Incident management system to identify, assign & escalate SLA breaches proactively from scratch with 0 engineering bandwidth automating monitoring, actioning & operations"
+            ],
+            "metrics": [
+              {
+                "value": "25%↓",
+                "label": "Cancellations"
+              },
+              {
+                "value": "99.5%↑",
+                "label": "Audit coverage"
+              },
+              {
+                "value": "~3x",
+                "label": "Consult TaT SLA"
+              }
+            ]
+          }
+        ],
+        "recognition": [
+          {
+            "title": "Winner - Mosaic Multiplier",
+            "year": "2025",
+            "description": "Top 10 performers across the organisation to overdeliver on the OKRs"
+          },
+          {
+            "title": "Winner - Sharks of Mosaic",
+            "year": "2025",
+            "description": "Ideathon + Pitch - A contest across the organisaton with 35+ entries"
+          }
+        ]
+      },
+      {
+        "period": "2023 – 2024",
+        "narrative": "Shifted from building features to driving growth. Led D2C product strategy and laid the groundwork for the doctor allocation system.",
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=1200&q=80",
+            "preview": "https://images.unsplash.com/photo-1522071820081-009c2c2c0a?w=400&q=80"
+          },
+          "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
+        ],
+        "work": [
+          {
+            "role": "Product Manager",
+            "company": "Mosaic Wellness",
+            "duration": "Apr 2022 – Oct 2023",
+            "businessImpact": "30% MAU growth across D2C telehealth products, directly contributing to Series B metrics",
+            "highlights": [
+              "Growth Lead: drove ~30% MAU growth across D2C telehealth products",
+              "Doctor Allocation Engine v1: significantly reduced unassigned consultation rate"
+            ],
+            "metrics": [
+              {
+                "value": "30%↑",
+                "label": "MAU growth"
+              }
+            ]
+          }
+        ],
+        "recognition": [
+          {
+            "title": "NCPI Fintech Hackathon",
+            "year": "2024",
+            "description": "Built a working payments prototype in 48 hours — top 3 finish"
+          },
+          {
+            "title": "MumbaiHACKS",
+            "year": "2023",
+            "description": "Won the healthcare track with a real-time doctor matching prototype"
+          }
+        ]
+      },
+      {
+        "period": "2021 – 2022",
+        "narrative": "First product management role. Moved from design into PM at Mosaic while finishing a stint designing fintech tools.",
+        "images": [
+          "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80",
+          "https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=600&q=80"
+        ],
+        "work": [
+          {
+            "role": "Associate Product Manager",
+            "company": "Mosaic Wellness",
+            "duration": "Nov 2021 – Apr 2022",
+            "highlights": [
+              "Built post-purchase flows and reduced cancellation rates",
+              "Developed Doctor Quality scoring model"
+            ]
+          },
+          {
+            "role": "Product Designer",
+            "company": "Congruent Solutions",
+            "duration": "Jul 2021 – Nov 2021",
+            "highlights": [
+              "Designed fintech SaaS products for US wealth management clients"
+            ]
+          }
+        ],
+        "recognition": [
+          {
+            "title": "Asian Paints Competition Winner",
+            "year": "2021",
+            "description": "National-level design competition for spatial and brand experience"
+          }
+        ]
+      },
+      {
+        "period": "2020 – 2021",
+        "narrative": "Transitioned from design school into industry — consulting, researching, and finding my way toward product.",
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&q=80",
+            "preview": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=80"
+          }
+        ],
+        "work": [
+          {
+            "role": "Product Consultant",
+            "company": "RSK Pharmacy",
+            "duration": "Jan 2021 – Jun 2021",
+            "highlights": [
+              "Built pharmacy management system from scratch"
+            ]
+          },
+          {
+            "role": "UX Researcher",
+            "company": "DQ Labs",
+            "duration": "Sep 2020 – Dec 2020",
+            "highlights": [
+              "ML model labeling UX for computer vision datasets"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Master of Design (Universal Design)",
+            "institution": "National Institute of Design",
+            "period": "2019 – 2021"
+          }
+        ]
+      },
+      {
+        "period": "Pre 2020",
+        "narrative": "Architecture school taught me how to think in systems and spaces — a foundation that carries into every product decision.",
+        "education": [
+          {
+            "degree": "Bachelor of Architecture",
+            "institution": "Chandigarh College of Architecture",
+            "period": "2014 – 2019"
+          }
+        ]
+      }
+    ],
+    "links": {
+      "linkedin": "https://linkedin.com/in/himanshukk",
+      "email": "hello.hemanshoo@gmail.com"
+    }
+  }
+}

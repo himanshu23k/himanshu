@@ -9,12 +9,16 @@ import type {
   WorkPreviewConfig,
   DecisionStoryConfig,
   DefaultsConfig,
+  ThinkingConfig,
+  BackgroundConfig,
 } from "@/types/content";
 
 // Import JSON files
 import homeConfig from "../../content-config/pages/home.json";
 import heroConfig from "../../content-config/components/hero.json";
 import workPreviewConfig from "../../content-config/components/workPreview.json";
+import thinkingConfig from "../../content-config/components/thinking.json";
+import backgroundConfig from "../../content-config/components/background.json";
 import aiQualityAuditDecision from "../../content-config/decisions/ai-quality-audit.json";
 import telehealthDecision from "../../content-config/decisions/telehealth-system.json";
 import defaults from "../../content-config/shared/defaults.json";
@@ -46,6 +50,14 @@ export function loadHeroConfig(): HeroConfig {
 
 export function loadWorkPreviewConfig(): WorkPreviewConfig {
   return COMPONENT_CONFIGS["workPreview-selected"];
+}
+
+export function loadThinkingConfig(): ThinkingConfig {
+  return thinkingConfig as ThinkingConfig;
+}
+
+export function loadBackgroundConfig(): BackgroundConfig {
+  return backgroundConfig as BackgroundConfig;
 }
 
 // ============================================================================

@@ -1,0 +1,29 @@
+{
+  "componentId": "thinking",
+  "data": {
+    "title": {
+      "prefix": "How I ",
+      "emphasis1": "think",
+      "connector": "",
+      "emphasis2": "",
+      "suffix": ""
+    },
+    "howIDecide": {
+      "title": "How I decide",
+      "heuristics": [
+        "Design systems before features",
+        "Automate judgment, not just workflows",
+        "Own outcomes, not lanes",
+        "Measure what changes behavior, not what feels good"
+      ]
+    },
+    "whatIDontOptimizeFor": {
+      "title": "What I don't optimize for",
+      "items": [
+        "Coverage across all bases",
+        "Consensus at the cost of speed",
+        "Features that don't change metrics"
+      ]
+    }
+  }
+}

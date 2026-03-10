@@ -13,7 +13,7 @@
         "id": "ai-quality-audit",
         "role": "Senior Product Manager",
         "company": "Mosaic Wellness",
-        "title": "AI-Powered Quality Audit System",
+        "title": "Audit System at Scale",
         "decisionHook": "When manual audits capped quality visibility at 7%, I chose to automate judgment instead of hiring more reviewers.",
         "whyItMattered": "Quality audits were blocking scale and trust across the telehealth platform.",
         "image": {
@@ -35,7 +35,7 @@
           "alt": "Telehealth Consultation System"
         },
         "decisionLink": "/decisions/telehealth-system",
-        "status": "coming-soon"
+        "status": "available"
       },
       {
         "id": "telehealth-system",
@@ -49,7 +49,7 @@
           "alt": "Telehealth Consultation System"
         },
         "decisionLink": "/decisions/telehealth-system",
-        "status": "coming-soon"
+        "status": "available"
       },
       {
         "id": "telehealth-system",
@@ -63,7 +63,7 @@
           "alt": "Telehealth Consultation System"
         },
         "decisionLink": "/decisions/telehealth-system",
-        "status": "coming-soon"
+        "status": "available"
       }
     ]
   }
