@@ -9,22 +9,57 @@ interface TimelineItem {
 export function Timeline({ data }: { data: TimelineItem[] }) {
   const ref = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
-  const [height, setHeight] = useState(0);
+  const [lineMetrics, setLineMetrics] = useState({ top: 0, height: 0 });
 
   useEffect(() => {
-    if (ref.current) {
-      const rect = ref.current.getBoundingClientRect();
-      setHeight(rect.height);
-    }
-  }, []);
+    const el = ref.current;
+    if (!el) return;
+
+    const updateMetrics = () => {
+      const items = el.querySelectorAll<HTMLElement>("[data-timeline-item]");
+      if (items.length === 0) {
+        setLineMetrics({ top: 0, height: el.scrollHeight });
+        return;
+      }
+
+      const first = items[0];
+      const last = items[items.length - 1];
+      // Dot sits at the top of each item's content box (after padding).
+      // Use layout offsets — not getBoundingClientRect — so sticky doesn't skew height.
+      const firstPad = parseFloat(getComputedStyle(first).paddingTop) || 0;
+      const lastPad = parseFloat(getComputedStyle(last).paddingTop) || 0;
+      const top = first.offsetTop + firstPad + 20; // h-10 / 2
+      const bottom = last.offsetTop + lastPad + 20;
+      setLineMetrics({ top, height: Math.max(0, bottom - top) });
+    };
+
+    updateMetrics();
+
+    const observer = new ResizeObserver(() => {
+      requestAnimationFrame(updateMetrics);
+    });
+    observer.observe(el);
+    window.addEventListener("resize", updateMetrics);
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", updateMetrics);
+    };
+  }, [data]);
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
-    offset: ["start 10%", "end 50%"],
+    // Fill advances as the timeline crosses the upper third of the viewport
+    // (aligned with sticky period labels / tab bar)
+    offset: ["start 30%", "end 30%"],
   });
 
-  const heightTransform = useTransform(scrollYProgress, [0, 1], [0, height]);
-  const opacityTransform = useTransform(scrollYProgress, [0, 0.1], [0, 1]);
+  const heightTransform = useTransform(
+    scrollYProgress,
+    [0, 1],
+    [0, lineMetrics.height]
+  );
+  const opacityTransform = useTransform(scrollYProgress, [0, 0.05], [0, 1]);
 
   return (
     <div ref={containerRef} className="w-full font-sans">
@@ -32,10 +67,11 @@ export function Timeline({ data }: { data: TimelineItem[] }) {
         {data.map((item, index) => (
           <div
             key={index}
-            className="flex justify-start pt-8 md:pt-40 md:gap-10"
+            data-timeline-item
+            className="flex justify-start pt-8 md:pt-20 md:gap-10"
           >
             {/* Left: sticky large period label + dot */}
-            <div className="md:sticky flex flex-col md:flex-row z-40 items-center top-32 self-start max-w-xs lg:max-w-sm md:w-full">
+            <div className="md:sticky flex flex-col md:flex-row z-40 items-center top-28 self-start max-w-xs lg:max-w-sm md:w-full">
               {/* Dot on the animated line — first dot pulses as "current" */}
               <div className="h-10 absolute left-8 w-10 -translate-x-1/2 rounded-full bg-dark-900 flex items-center justify-center">
                 <motion.div
@@ -71,10 +107,13 @@ export function Timeline({ data }: { data: TimelineItem[] }) {
           </div>
         ))}
 
-        {/* Animated vertical line */}
+        {/* Animated vertical line — from first dot to last dot */}
         <div
-          style={{ height: height + "px" }}
-          className="absolute left-8 top-0 overflow-hidden w-[2px] bg-gradient-to-b from-transparent via-dark-500 to-transparent [mask-image:linear-gradient(to_bottom,transparent_0%,black_10%,black_90%,transparent_100%)]"
+          style={{
+            top: lineMetrics.top,
+            height: lineMetrics.height,
+          }}
+          className="absolute left-8 overflow-hidden w-[2px] bg-gradient-to-b from-transparent via-dark-500 to-transparent [mask-image:linear-gradient(to_bottom,transparent_0%,black_10%,black_90%,transparent_100%)]"
         >
           <motion.div
             style={{

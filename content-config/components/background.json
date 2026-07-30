@@ -5,7 +5,7 @@
       "prefix": "From architecture to AI — ",
       "emphasis1": "systems thinking",
       "connector": "&",
-      "emphasis2": "product leadership",
+      "emphasis2": "product journey",
       "suffix": " across 8 years"
     },
     "sections": {
@@ -28,26 +28,31 @@
     },
     "timeline": [
       {
-        "period": "2025 – Now",
+        "period": "2026 – Now",
+        "narrative": "Stepped into Associate Director scope — owning platform and product direction across Mosaic's brand portfolio.",
+        "work": [
+          {
+            "role": "Associate Director",
+            "company": "Mosaic Wellness",
+            "duration": "2026 – Present",
+            "highlights": [
+              "Lead the platform charter across commerce, care and operations — direct two product managers and steer a pod of two designers, one product engineer and two engineers.",
+              "Shipped AI-assisted systems across the organisation for both internal operations and customer-facing workflows — prototyped and built hands-on, then hardened with the pod into production tooling teams use daily.",
+              "Set the platform roadmap and review rhythm — scoping, instrumentation and success metrics — so squads ship against outcomes rather than feature lists.",
+              "Incubated the affiliate marketing programme — customers, creators and doctors earning on referral — and handed the logical framework and backend to a dedicated PM as the pod expanded."
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2024 – 2026",
         "narrative": "Driving platform initatives to supplement business goals across 3 brands with 10M+ MAU",
-        "images": [
-          {
-            "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80",
-            "preview": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80"
-          },
-          {
-            "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&q=80",
-            "preview": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&q=80"
-          },
-          "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
-          "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80"
-        ],
         "work": [
           {
             "role": "Senior Product Manager",
             "company": "Mosaic Wellness",
-            "duration": "Oct 2024 – Present",
-            "businessImpact": "~$4M+ cummulative revenue in FY 25-26",
+            "duration": "Oct 2024 – 2026",
+            "businessImpact": "~₹7Cr+ to CM in FY 25-26",
             "highlights": [
               "Reduced cancellation rate by ~25%, directly contributing to booked revenue",
               "AI Consultation Audit System: scaled to ~99.5% audit coverage from 7% with Manual audits, enabling the transition of full-time employed doctors to gig-doctor model. Contrbuting to reduction of fixed doctor costs without incurring overhead of manual quality audits",
@@ -80,19 +85,17 @@
             "title": "Winner - Sharks of Mosaic",
             "year": "2025",
             "description": "Ideathon + Pitch - A contest across the organisaton with 35+ entries"
+          },
+          {
+            "title": "1st Runner's Up - NCPI Fintech Hackathon",
+            "year": "2025",
+            "description": "Built a working prototype with Fashtag data for Begaluru Toll Lanes Traffic Management in 24 hours"
           }
         ]
       },
       {
-        "period": "2023 – 2024",
-        "narrative": "Shifted from building features to driving growth. Led D2C product strategy and laid the groundwork for the doctor allocation system.",
-        "images": [
-          {
-            "src": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=1200&q=80",
-            "preview": "https://images.unsplash.com/photo-1522071820081-009c2c2c0a?w=400&q=80"
-          },
-          "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
-        ],
+        "period": "2022 – 2024",
+        "narrative": "Shifted from building features to driving telehealth charter",
         "work": [
           {
             "role": "Product Manager",
@@ -127,10 +130,6 @@
       {
         "period": "2021 – 2022",
         "narrative": "First product management role. Moved from design into PM at Mosaic while finishing a stint designing fintech tools.",
-        "images": [
-          "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80",
-          "https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=600&q=80"
-        ],
         "work": [
           {
             "role": "Associate Product Manager",
@@ -161,12 +160,6 @@
       {
         "period": "2020 – 2021",
         "narrative": "Transitioned from design school into industry — consulting, researching, and finding my way toward product.",
-        "images": [
-          {
-            "src": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&q=80",
-            "preview": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=80"
-          }
-        ],
         "work": [
           {
             "role": "Product Consultant",
